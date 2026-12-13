@@ -1,0 +1,14 @@
+CHANNELS = 4
+MS = 380
+ADC = 125_000_000
+ANALOG = ADC * 4
+BITS = 14
+FULL_SCALE = 1.0
+GAIN_DB = 30
+FC = 21_200_000
+THRESHOLD_DB = 9
+CAL_MS = 64
+RING_MS = 250
+PRE = POST = 100
+SAVE_RAW = False  # first complete event only
+FFT = 16384
